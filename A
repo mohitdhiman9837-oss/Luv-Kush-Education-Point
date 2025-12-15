@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+        }
+
+        /* Header */
+        header {
+            background: #0d6efd;
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+        }
+
+        /* Navigation */
+        nav {
+            background: #084298;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Main content */
+        .container {
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        /* Button */
+        .btn {
+            display: inline-block;
+            background: #0d6efd;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background: #084298;
+        }
+
+        /* Footer */
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>My Simple Website</h1>
+    <p>HTML & CSS Practice</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+    <div class="card">
+        <h2>Welcome</h2>
+        <p>
+            Yeh ek simple HTML aur CSS website hai.
+            Aap ise learning, project ya coaching website ke liye modify kar sakte hain.
+        </p>
+        <a href="#" class="btn">Read More</a>
+    </div>
+
+    <div class="card">
+        <h2>Our Services</h2>
+        <ul>
+            <li>Web Design</li>
+            <li>Online Classes</li>
+            <li>Education Support</li>
+        </ul>
+    </div>
+</div>
+
+<footer>
+    <p>© 2025 My Website | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
